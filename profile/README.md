@@ -1,21 +1,15 @@
-# Current Projects
+# ExoKomodo
 
-# Right now...
+## Main Focus
 
-My main thing is this [De-Googling Startup](https://github.com/autobutler-org/autobutler)
+- [Autobutler](https://github.com/autobutler-org/autobutler) — De-Googling Startup
 
-## On the side...
+## Core Projects
 
-- [Vulkan Game Engine](https://github.com/exokomodo/drakon)
-- [Ralph loop implementation](https://github.com/exokomodo/im-gonna-ralph)
-- Project Templates
-  - [C++](https://github.com/exokomodo/template-cpp)
-  - [Golang](https://github.com/exokomodo/template-golang)
-  - [Python](https://github.com/exokomodo/template-python)
-  - [TypeScript](https://github.com/exokomodo/template-typescript)
-
-## What else I wish I was working on...
-
-- [My Programming Language](https://github.com/exokomodo/daybreak)
-- [My own text editor in my language](https://github.com/exokomodo/bred)
-- Anything with my own language or a compiler...
+- [`summa`](https://github.com/exokomodo/summa) — Zero-dependency C23 standard library monorepo (home of the unified `komodo` game engine and `daybreak` language)
+- [`rhema`](https://github.com/exokomodo/rhema) — Persistent Common Lisp REPL for LLMs (paired with [`clython`](https://github.com/exokomodo/clython))
+- [`arcade`](https://github.com/exokomodo/arcade) — Playable games showcase (`rogue-type` and future `komodo` games)
+- [`skills`](https://github.com/exokomodo/skills) — Reusable AI agent skills and plugins
+- [`templates`](https://github.com/exokomodo/templates) — Unified multi-language project templates
+- [`spigot`](https://github.com/exokomodo/spigot) — Self-hosted RSS manager & publisher
+- [`exokomodo`](https://github.com/exokomodo/exokomodo) — exokomodo.com (Blazor WebAssembly + custom C# P5 wrapper)
