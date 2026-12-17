@@ -24,10 +24,6 @@ Daily cross-org compliance checks—verifying licenses, copyright ownership, `CO
 - **Code Owners & Repository Admins:** `@exokomodo/admins` is configured as the `CODEOWNERS` team and granted repository `Admin` permissions across all active repositories.
 - **Meta-Planning & Pre-Planning:** Cross-project proposals, architectural designs, and decisions live in [`exokomodo/workspace`](https://github.com/exokomodo/workspace), while individual implementation tasks live on each repository's own issue board.
 
-## Main Focus
-
-- [Autobutler](https://github.com/autobutler-org/autobutler) — De-Googling Startup
-
 ## Core Projects
 
 - [`workspace`](https://github.com/exokomodo/workspace) — Config-driven Python org repository manager (`workspace.toml`), AI agent workspace, meta-planning & design hub, and daily cross-org compliance validator (replaces legacy git submodules)
